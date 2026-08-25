@@ -1,0 +1,30 @@
+# Results
+/results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data (too large for git)
+data/
+
+# Pretrained weights (large binary files)
+chem_lib/model_gin/
+
+# Paper PDF
+*.pdf
+
+# OS
+.DS_Store
+
+# Logs
+nohup*
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
